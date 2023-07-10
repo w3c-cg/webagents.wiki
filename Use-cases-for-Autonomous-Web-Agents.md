@@ -1,0 +1,6 @@
+Here is a list of use cases where we want autonomous agents that can flexibly operate on the Web:
+
+## Use case 1: ...
+
+## Use case 2: ...
+
