@@ -4,6 +4,8 @@ We invite you to use this wiki page for sharing pointers and references on topic
 
 # Software & Tooling
 
+There is a list of existing Web of Things tools at <https://www.w3.org/WoT/developers/>. If something is not listed there or is not a W3C WoT tool/software, you can add them below.
+
 - **Name**: Description. Link to Software/Tool. Link to issue that proposed this.
 
 # Standards & Open Specifications
