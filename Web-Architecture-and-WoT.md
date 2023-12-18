@@ -10,16 +10,21 @@ There is a list of existing Web of Things tools at <https://www.w3.org/WoT/devel
 
 # Standards & Open Specifications
 
+- **W3C Web of Things**: The Web of Things (WoT) seeks to counter the fragmentation of the IoT by using and extending existing, standardized Web technologies. By providing standardized metadata and other re-usable technological building blocks, W3C WoT enables easy integration across IoT platforms and application domains. <https://www.w3.org/WoT/>.
 - **Name**: Description. Link to Standard/Specification. Link to issue that proposed this.
 
 # Relevant Communities & Events
 
+- **W3C Web of Things Community Group**: The goal of Web of Things Community Group is to accelerate the community activities around the recommendations and notes published by the WoT Working Group and Interest Group. <https://www.w3.org/community/wot/>. 
 - **Name**: Description. Link to Community/Event. Link to issue that proposed this.
 
 # Reading Materials
 
 ## Online Documentation / Tutorials / Courses
 
+- **What is WoT? Tutorial**: Video and Website to help newcomers learn about the Web of Things. <https://w3c.github.io/wot-cg/tutorials/whatiswot/>.
+- **Name**: Description. Link to Reading Material. Link to issue that proposed this.
+https://www.w3.org/WoT/about/articles/
 - **Name**: Description. Link to Reading Material. Link to issue that proposed this.
 
 ## Books
