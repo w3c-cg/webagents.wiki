@@ -22,3 +22,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 * Review of Task Forces
   * Task Force Proposal: Manageable Affordances
 * Open discussion
+
+## Meeting Notes
+[Link to Meeting Notes](https://annuel2.framapad.org/p/n3h5iqdnko-a5j3)
+
