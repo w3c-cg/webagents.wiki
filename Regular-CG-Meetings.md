@@ -16,9 +16,9 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 # Next meeting: Thursday (Jan. 18), 9 AM CET
 
 ## Proposed Agenda
-* Introduction [Andrei]
+* Introduction
   * Introduction of new participants (if any)
   * General CG updates
 * Review of Task Forces
-  * Task Force Proposal: Manageable Affordances [Ege & Andrei]
+  * Task Force Proposal: Manageable Affordances
 * Open discussion
