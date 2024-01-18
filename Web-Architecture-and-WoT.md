@@ -23,8 +23,7 @@ There is a list of existing Web of Things tools at <https://www.w3.org/WoT/devel
 ## Online Documentation / Tutorials / Courses
 
 - **What is WoT? Tutorial**: Video and Website to help newcomers learn about the Web of Things. <https://w3c.github.io/wot-cg/tutorials/whatiswot/>.
-- **Name**: Description. Link to Reading Material. Link to issue that proposed this.
-https://www.w3.org/WoT/about/articles/
+- **WoT Articles**: List of articles curated by the WoT IG. https://www.w3.org/WoT/about/articles/
 - **Name**: Description. Link to Reading Material. Link to issue that proposed this.
 
 ## Books
