@@ -15,7 +15,8 @@ There is a list of existing Web of Things tools at <https://www.w3.org/WoT/devel
 
 # Relevant Communities & Events
 
-- **W3C Web of Things Community Group**: The goal of Web of Things Community Group is to accelerate the community activities around the recommendations and notes published by the WoT Working Group and Interest Group. <https://www.w3.org/community/wot/>. 
+- **W3C Web of Things Community Group**: The goal of Web of Things Community Group is to accelerate the community activities around the recommendations and notes published by the WoT Working Group and Interest Group. <https://www.w3.org/community/wot/>.
+- **W3C Web Thing Protocol Community Group**: The mission of this group is to define a common protocol for communicating with connected devices over the web, to enable ad-hoc interoperability on the Web of Things.  <https://www.w3.org/community/web-thing-protocol/>. 
 - **Name**: Description. Link to Community/Event. Link to issue that proposed this.
 
 # Reading Materials
@@ -28,6 +29,7 @@ There is a list of existing Web of Things tools at <https://www.w3.org/WoT/devel
 
 ## Books
 
+- **Building the Web of Things**: Building the Web of Things is a hands-on guide that teaches how to design and implement scalable, flexible, and industry-ready IoT solutions on the Web. Please note that this predates the standardization efforts at the W3C. <http://webofthings.org/book/>
 - **Name**: Description. Link to Reading Material. Link to issue that proposed this.
 
 ## Papers
