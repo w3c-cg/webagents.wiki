@@ -18,6 +18,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 ## Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
+  * Review minutes from the previous meeting
   * General CG updates
 * Review of Task Forces
   * Task Force Proposal: Use Cases
