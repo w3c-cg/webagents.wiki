@@ -20,6 +20,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Introduction of new participants (if any)
   * General CG updates
 * Review of Task Forces
+  * Task Force Proposal: Use Cases
   * Manageable Affordances Task Force
 * Open discussion
 
