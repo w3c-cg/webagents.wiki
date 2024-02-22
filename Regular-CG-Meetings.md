@@ -13,7 +13,7 @@ The typical agenda of a regular meeting includes:
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
 
-# Next meeting: Monday (Feb. 15), 9 AM CET
+# Next meeting: Monday (Feb. 26), 4 PM CET
 
 ## Proposed Agenda
 * Introduction
@@ -25,8 +25,8 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Use Cases Task Force
   * Manageable Affordances Task Force
 * Open discussion
-  * Scenarios for Manageable Affordances
+  * Scenarios for Manageable Affordances (cont'd)
+  * Requirements for Manageable Affordances
 
 ## Meeting Notes
-[Link to Meeting Notes](https://annuel2.framapad.org/p/19ob6p8bfh-a62b)
-
+[Link to Meeting Notes](https://annuel2.framapad.org/p/wpfj0gkggv-a67r)
