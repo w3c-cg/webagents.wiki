@@ -21,7 +21,6 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Review minutes from the previous meeting
   * General CG updates
 * Review of Task Forces
-  * Task Force Proposal: Socio-technical Networks (Antoine Zimmermann)
   * Use Cases Task Force
   * Manageable Affordances Task Force
 * Open discussion
