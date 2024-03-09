@@ -13,7 +13,7 @@ The typical agenda of a regular meeting includes:
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
 
-# Next meeting: Monday (Feb. 26), 4 PM CET
+# Next meeting: Thursday (Mar. 14), 9 AM CET
 
 ## Proposed Agenda
 * Introduction
@@ -21,11 +21,10 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Review minutes from the previous meeting
   * General CG updates
 * Review of Task Forces
-  * Use Cases Task Force
   * Manageable Affordances Task Force
-* Open discussion
-  * Scenarios for Manageable Affordances (cont'd)
-  * Requirements for Manageable Affordances
+  * Use Cases Task Force
+* Invited Talk:
+  * Patrick Hochstenbach (Ghent University) — Decentralized Scholarly Communication and Web Agents
 
 ## Meeting Notes
-[Link to Meeting Notes](https://annuel2.framapad.org/p/wpfj0gkggv-a67r)
+[Link to Meeting Notes](https://annuel2.framapad.org/p/lg2cxuq65d-a6i6)
