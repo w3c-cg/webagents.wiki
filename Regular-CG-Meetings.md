@@ -16,6 +16,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 # Next meeting: Thursday (Mar. 14), 9 AM CET
 
 ## Proposed Agenda
+* Invited Talk: Patrick Hochstenbach (Ghent University) — Decentralized Scholarly Communication and Web Agents
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
@@ -23,8 +24,6 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 * Review of Task Forces
   * Manageable Affordances Task Force
   * Use Cases Task Force
-* Invited Talk:
-  * Patrick Hochstenbach (Ghent University) — Decentralized Scholarly Communication and Web Agents
 
 ## Meeting Notes
 [Link to Meeting Notes](https://annuel2.framapad.org/p/lg2cxuq65d-a6i6)
