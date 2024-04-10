@@ -24,6 +24,10 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Manageable Affordances Task Force
   * Use Cases Task Force
 * Open discussion
+  * Requirements for manageable affordances
+  * How to evaluate use cases?
+  * Timeline for the first CG report on use cases
+  * Engagement
 
 ## Meeting Notes
 [Link to Meeting Notes](https://annuel2.framapad.org/p/h3zgryar9z-a73p)
