@@ -1,5 +1,7 @@
 Here is a list of use cases where we want autonomous agents that can flexibly operate on the Web:
 
+List of domain areas: https://annuel2.framapad.org/p/webagents-uc-tf-areas-a7ed?lang=en
+
 ## Use case 1: Assistant in discussion boards.
 
 A Web agent that can monitor arbitrary discussion threads (Twitter feed, forums, Github issues, subreddit, etc.) so that whenever someone (or some other software agent) mentions `@discussionBot` the agent tries to interpret the text after this mention and act accordingly, especially producing a reply to the thread. For instance:
