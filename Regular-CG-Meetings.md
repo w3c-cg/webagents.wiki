@@ -24,7 +24,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Manageable Affordances Task Force
   * Use Cases Task Force
 * Open discussion
-  * Proposals of topics for invited talks
+  * DKG workshop
 
 ## Meeting Notes
-[Link to Meeting Notes](https://annuel2.framapad.org/p/q8akgvifl9-a8cy)
+[Link to Meeting Notes](https://annuel2.framapad.org/p/78059zlq1f-a8nr)
