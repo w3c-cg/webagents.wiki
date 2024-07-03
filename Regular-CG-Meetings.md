@@ -12,10 +12,9 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
+## Next meeting: Monday (July 3), 9 AM CET
 
-# Next meeting: Monday (July 3), 9 AM CET
-
-## Proposed Agenda
+### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
@@ -26,5 +25,21 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 * Open discussion
   * DKG workshop
 
-## Meeting Notes
+### Meeting Notes
 [Link to Meeting Notes](https://annuel2.framapad.org/p/78059zlq1f-a8nr)
+
+## Content
+
+From September 2024, we intend to organize focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
+
+Current list of topic proposals:
+* personal assistants & digital companions
+* LLMs and agents
+* agents sharing their learning experience
+* embodied AI
+
+List of use cases proposed for focused meetings:
+* industrial manufacturing
+* building automation
+* healthcare/rehabilitation
+* traffic and mobility
