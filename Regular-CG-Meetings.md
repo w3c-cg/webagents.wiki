@@ -39,6 +39,7 @@ Current list of topic proposals:
 * embodied AI
 
 List of domain areas for focused discussions on use cases:
+* agriculture
 * industrial manufacturing
 * building automation
 * healthcare/rehabilitation
