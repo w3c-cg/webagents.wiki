@@ -38,7 +38,7 @@ Current list of topic proposals:
 * agents sharing their learning experience
 * embodied AI
 
-List of use cases proposed for focused meetings:
+List of domain areas for focused discussions on use cases:
 * industrial manufacturing
 * building automation
 * healthcare/rehabilitation
