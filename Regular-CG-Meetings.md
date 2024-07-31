@@ -23,7 +23,8 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Manageable Affordances Task Force
   * Use Cases Task Force
 * Open discussion
-
+  * Regular meetings from Sep. 2024: Do we need a new poll?
+  * Hypermedia MAS demo (Andrei Ciortea et al.; to be presented at EUMAS 2024)
 
 ### Meeting Notes
 [Link to Meeting Notes](https://annuel2.framapad.org/p/9smroeuw2a-a96d)
