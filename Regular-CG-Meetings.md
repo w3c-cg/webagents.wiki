@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Thursday (Aug. 1), 9 AM CET
+## Next meeting: Thursday (Sep. 30), 4 PM CET
 
 ### Proposed Agenda
 * Introduction
@@ -23,15 +23,14 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Manageable Affordances Task Force
   * Use Cases Task Force
 * Open discussion
-  * Regular meetings from Sep. 2024: Do we need a new poll?
-  * Hypermedia MAS show-and-tell (Andrei Ciortea et al.; demo to be presented at EUMAS 2024)
+  * WoT Week 2024
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel2.framapad.org/p/9smroeuw2a-a96d)
+[Link to Meeting Notes](https://annuel2.framapad.org/p/f356v8uik6-aaac)
 
 ## Content
 
-From September 2024, we intend to organize focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
+From autumn 2024, we intend to organize focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
 
 Current list of topic proposals:
 * personal assistants & digital companions
