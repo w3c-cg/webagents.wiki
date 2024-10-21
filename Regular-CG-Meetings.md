@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Thursday (Sep. 30), 4 PM CET
+## Next meeting: Thursday (Oct. 17), 07:00 UTC (9 am CEST)
 
 ### Proposed Agenda
 * Introduction
@@ -23,10 +23,10 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Manageable Affordances Task Force
   * Use Cases Task Force
 * Open discussion
-  * WoT Week 2024
+  * Use Cases: Healthcare
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel2.framapad.org/p/f356v8uik6-aaac)
+[Link to Meeting Notes](https://annuel2.framapad.org/p/v7a68w6260-aam7)
 
 ## Content
 
