@@ -23,6 +23,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Manageable Affordances Task Force
   * Use Cases Task Force
 * Open discussion
+  * TF Proposal: Web-based MAS TF
   * JADE-hypermedia: A Hypermedia Extension for the JADE Platform
 
 ### Meeting Notes
