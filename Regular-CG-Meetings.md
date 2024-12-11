@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Thursday (Nov. 14), 9 am CET
+## Next meeting: Thursday (Dec. 12), 9 am CET
 
 ### Proposed Agenda
 * Introduction
@@ -22,9 +22,8 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 * Review of Task Forces
   * Manageable Affordances Task Force
   * Use Cases Task Force
-* Open discussion
-  * TF Proposal: Web-based MAS TF
-  * JADE-hypermedia: A Hypermedia Extension for the JADE Platform
+* Open discussion: Evolution, Self-Organization, and (Cognitive) Stigmergy
+  * Content input: Samuele Burattini, Jean-Paul Calbimonte, Andrei Ciortea, and Julian Padget
 
 ### Meeting Notes
 [Link to Meeting Notes](https://annuel2.framapad.org/p/p26yyiebo0-ab4v)
