@@ -26,7 +26,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * Content input: Samuele Burattini, Jean-Paul Calbimonte, Andrei Ciortea, and Julian Padget
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel2.framapad.org/p/p26yyiebo0-ab4v)
+[Link to Meeting Notes](https://annuel.framapad.org/p/dhi1ptlepr-abmw)
 
 ## Content
 
