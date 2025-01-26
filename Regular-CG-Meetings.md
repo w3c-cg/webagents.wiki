@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Thursday (Jan. 16), 9 am CET
+## Next meeting: Thursday (Jan. 27), 4 pm CET
 
 ### Proposed Agenda
 * Introduction
@@ -21,11 +21,10 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
   * General CG updates
 * Review of Task Forces
 * Open discussion:
-  * Interoperability Task Force
-  * Embodiment in Hypermedia Environments
+  * Embodiment in Hypermedia Environments (continued)
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/543ieebzqc-ac5m)
+[Link to Meeting Notes](https://annuel.framapad.org/p/A5-usjl3mgmQQSPq9zlr)
 
 ## Content
 
