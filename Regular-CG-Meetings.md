@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Thursday (Jan. 27), 4 pm CET
+## Next meeting: Thursday (Jan. 27), 5 pm CET
 
 ### Proposed Agenda
 * Introduction
