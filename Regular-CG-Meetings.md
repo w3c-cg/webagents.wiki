@@ -1,4 +1,4 @@
-The WebAgents Community Group (CG) is meeting every 2 weeks on **Mondays (4-5 PM CET)** and **Thursdays (9-10 AM CET)** ([timezone conversions](https://www.timeanddate.com/worldclock/converter.html)). All CG events are published in the [group's calendar](https://www.w3.org/groups/cg/webagents/calendar/).
+The WebAgents Community Group (CG) is meeting every 2 weeks on **Mondays (5-6 PM CET)** and **Fridays (9-10 AM CET)** ([timezone conversions](https://www.timeanddate.com/worldclock/converter.html)). All CG events are published in the [group's calendar](https://www.w3.org/groups/cg/webagents/calendar/).
 
 The typical agenda of a regular meeting includes:
 * Introduction [15 min]
@@ -12,21 +12,24 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Thursday (Jan. 27), 5 pm CET
+## Next meeting: Friday (Feb. 13), 9 am CET
+
+Date and time according to your location: https://zonestamp.toolforge.org/1739433600
 
 ### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Review of Task Forces
-* Open discussion:
-  * Embodiment in Hypermedia Environments (continued)
+* Presentation:
+  * Gaowei Chang on AgentNetworkProtocol
+* Open discussion
+  * AgentNetworkProtocol
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/A5-usjl3mgmQQSPq9zlr)
+[Link to Meeting Notes](https://annuel.framapad.org/p/Z7u1SCHs8jFfZq2Ep59g)
 
-## Content
+## Content (archive)
 
 We intend to organize focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
 
