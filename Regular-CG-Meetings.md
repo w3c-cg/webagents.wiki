@@ -12,9 +12,9 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Monday (Mar. 24), 5 pm CET (16:00 UTC)
+## Next meeting: Friday (April 11), 9 am CEST (07:00 UTC)
 
-Date and time according to your location: https://zonestamp.toolforge.org/1742832000
+Date and time according to your location: https://zonestamp.toolforge.org/1744354800
 
 ### Proposed Agenda
 * Introduction
@@ -22,10 +22,10 @@ Date and time according to your location: https://zonestamp.toolforge.org/174283
   * Review minutes from the previous meeting
   * General CG updates
 * Open discussion
-  * Interoperability TF: crystalise the TF description and push forward the discussion
+  * Interoperability TF: continue the discussion on the key areas of activity of the TF
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/mn9culgvjh-adjq)
+[Link to Meeting Notes](https://annuel.framapad.org/p/L3SAbp3YknUXsN4g3tUR)
 
 ## Content (archive)
 
