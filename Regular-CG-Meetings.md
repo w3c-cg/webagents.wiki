@@ -21,8 +21,10 @@ Date and time according to your location: https://zonestamp.toolforge.org/175008
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
+* Quick review of TFs
 * Open discussion
   * Participation at TPAC 2025
+  * Face-to-Face meeting in Bologna; joint meeting w/ HyperAgents workshop @ ECAI 2025
   * Interoperability TF: continue the discussion of the Interoperability TF report
 
 ### Meeting Notes
