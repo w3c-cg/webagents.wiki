@@ -12,23 +12,21 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (June 16), 5 pm CEST
+## Next meeting: Friday (July 4), 9 am CEST
 
-Date and time according to your location: https://zonestamp.toolforge.org/1750086000
+Date and time according to your location: https://zonestamp.toolforge.org/1751612400
 
 ### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
-  * General CG updates
+  * General CG updates (incl. TPAC 2025)
 * Quick review of TFs
 * Open discussion
-  * Participation at TPAC 2025
-  * Face-to-Face meeting in Bologna; joint meeting w/ HyperAgents workshop @ ECAI 2025
-  * Interoperability TF: continue the discussion of the Interoperability TF report
+  * Interoperability TF: continue the discussion of the TF report
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/awixxdiyun-af3o)
+[Link to Meeting Notes](https://annuel.framapad.org/p/o2o2a1otw4-affi)
 
 ## Content (archive)
 
