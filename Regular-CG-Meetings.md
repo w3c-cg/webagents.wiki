@@ -23,7 +23,7 @@ Date and time according to your location: https://zonestamp.toolforge.org/175403
   * General CG updates
 * Invited Talk
 
-**Amit Chopra - Why Agentic AI Needs Interaction-Oriented Programming**
+**Amit Chopra — Why Agentic AI Needs Interaction-Oriented Programming**
 
 **Abstract:** Agentic AI envisages the use of Generative AI, especially LLMs, as a decision-making engine for agents. Its value arises from the ability to reason flexibly in a variety of contexts but without explicit knowledge engineering.  Exploiting this flexibility requires approaches for modeling multiagent interactions that support flexibility. Workflow, the currently dominant paradigm for modeling interactions in Agentic, doesn't fit the bill; it hasn't since the 1990s.
 
@@ -36,7 +36,7 @@ In this talk, I will touch upon the past, the present, and the future of multiag
 Amit has given several tutorials and invited talks. His research has been funded by the UKRI and the EU.  He has a PhD in Computer Science from North Carolina State University. 
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/o2o2a1otw4-affi)
+[Link to Meeting Notes](https://annuel.framapad.org/p/grfc6hx03r-afqw)
 
 ## Content (archive)
 
