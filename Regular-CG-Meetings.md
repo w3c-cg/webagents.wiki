@@ -23,7 +23,7 @@ Date and time according to your location: https://zonestamp.toolforge.org/175645
   * General CG updates
 * Review of Task Forces
 * Open Discussion
-  * Interoperability Report
+  * [Interoperability Report](https://w3c-cg.github.io/webagents/TaskForces/Interoperability/Reports/report-interoperability.html)
 
 ### Meeting Notes
 [Link to Meeting Notes](https://annuel.framapad.org/p/pa4kn5rjqs-aggt)
