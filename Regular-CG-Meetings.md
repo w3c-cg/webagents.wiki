@@ -12,9 +12,9 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (Aug 11), 17:00 pm CEST
+## Next meeting: Friday (Aug 29), 09:00 pm CEST
 
-Date and time according to your location: https://zonestamp.toolforge.org/1754924400
+Date and time according to your location: https://zonestamp.toolforge.org/1756450800
 
 ### Proposed Agenda
 * Introduction
@@ -30,7 +30,7 @@ Date and time according to your location: https://zonestamp.toolforge.org/175492
 
 ## Content (archive)
 
-We intend to organize focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
+Focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
 
 Current list of topic proposals:
 * personal assistants & digital companions
