@@ -12,9 +12,9 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (Sept. 8), 17:00 CEST
+## Next meeting: Friday (Sept. 26), 9:00 CEST
 
-Date and time according to your location: https://zonestamp.toolforge.org/1757343600
+Date and time according to your location: https://zonestamp.toolforge.org/1758870000
 
 ### Proposed Agenda
 * Introduction
@@ -23,12 +23,9 @@ Date and time according to your location: https://zonestamp.toolforge.org/175734
   * General CG updates
 * Review of Task Forces
 * Open Discussion: Interoperability Report
-  * [Jérémy] Review updates for Section 3.4.3 [PR #94](https://github.com/w3c-cg/webagents/pull/94)
-  * [Jérémy] Review updates for Section 3.4.1: [PR #95](https://github.com/w3c-cg/webagents/pull/95)
-  * [Andrei & Rem] Review updates for Section 3.3: [PR #92](https://github.com/w3c-cg/webagents/pull/92)
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/kty4ez1kc7-agnp)
+[Link to Meeting Notes](https://annuel.framapad.org/p/7S9zDuyhwEFsHterAmNS)
 
 ## Content (archive)
 
