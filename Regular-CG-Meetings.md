@@ -12,9 +12,9 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (Sept. 26), 9:00 CEST
+## Next meeting: Friday (Oct. 6), 17:00 CEST
 
-Date and time according to your location: https://zonestamp.toolforge.org/1758870000
+Date and time according to your location: https://zonestamp.toolforge.org/1759762800
 
 ### Proposed Agenda
 * Introduction
@@ -22,10 +22,10 @@ Date and time according to your location: https://zonestamp.toolforge.org/175887
   * Review minutes from the previous meeting
   * General CG updates
 * Review of Task Forces
-* Open Discussion: Hybrid meeting at ECAI 2025
+* Open Discussion: Interop Report
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/7S9zDuyhwEFsHterAmNS)
+[Link to Meeting Notes](https://annuel.framapad.org/p/64fo6p88an-ah6e)
 
 ## Content (archive)
 
