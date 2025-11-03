@@ -22,7 +22,7 @@ Date and time according to your location: https://zonestamp.toolforge.org/176218
   * Review minutes from the previous meeting
   * General CG updates
 * Review of Task Forces
-* Open Discussion: Interop Report
+* Open Discussion: Interop Report - follow up on Architecture
 
 ### Meeting Notes
 [Link to Meeting Notes](https://annuel.framapad.org/p/hfxaporqfe-ahp4)
