@@ -14,18 +14,20 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 
 ## Next meeting: Friday (Nov. 3), 17:00 CET
 
-Date and time according to your location: https://zonestamp.toolforge.org/1762185600
+Date and time according to your location: https://zonestamp.toolforge.org/1763712000
 
 ### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Review of Task Forces
-* Open Discussion: Interop Report - follow up on Architecture
+* Updates from TPAC 2025
+* Open Discussion: Interop Report
+  * Section 3.3: Architectural Considerations
+  * Review Sections 4-11
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/hfxaporqfe-ahp4)
+[Link to Meeting Notes](https://annuel.framapad.org/p/5gy86f81hl-ai0g)
 
 ## Content (archive)
 
