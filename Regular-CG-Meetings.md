@@ -12,22 +12,20 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (Nov. 21), 09:00 CET
+## Next meeting: Monday (Dec. 1), 17:00 CET
 
-Date and time according to your location: https://zonestamp.toolforge.org/1763712000
+Date and time according to your location: https://zonestamp.toolforge.org/1764604800
 
 ### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Updates from TPAC 2025
 * Open Discussion: Interop Report
-  * Section 3.3: Architectural Considerations
-  * Review Sections 4-11
+  * Section 4: Identification
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/5gy86f81hl-ai0g)
+[Link to Meeting Notes](https://annuel.framapad.org/p/9v5sxu2e8e-ai7r)
 
 ## Content (archive)
 
