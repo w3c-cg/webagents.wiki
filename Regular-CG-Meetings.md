@@ -12,34 +12,17 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Monday (Dec. 1), 17:00 CET
+## Next meeting: Friday (Dec. 19), 09:00 CET
 
-Date and time according to your location: https://zonestamp.toolforge.org/1764604800
+Date and time according to your location: https://zonestamp.toolforge.org/1766131200
 
 ### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Open Discussion: Interop Report
-  * Section 4: Identification
+* Updates on Interop Report
+* Open discussion: A benchmark for Web agents
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/9v5sxu2e8e-ai7r)
-
-## Content (archive)
-
-Focused discussions on specific topics and use cases (see [regular meeting notes from June 17, 2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-06-17.md)).
-
-Current list of topic proposals:
-* personal assistants & digital companions
-* LLMs and agents
-* agents sharing their learning experience
-* embodied AI
-
-List of domain areas for focused discussions on use cases:
-* agriculture
-* industrial manufacturing
-* building automation
-* healthcare/rehabilitation (see [meeting notes from 17.10.2024](https://github.com/w3c-cg/webagents/blob/main/Meetings/RegularMeetings/2024-10-17/2024-10-17.md))
-* traffic and mobility
+[Link to Meeting Notes](https://annuel.framapad.org/p/x8mco9jd1q-aij1)
