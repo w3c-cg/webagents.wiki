@@ -12,17 +12,18 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (Dec. 19), 09:00 CET
+## Next meeting: Friday (Jan. 16), 09:00 CET
 
-Date and time according to your location: https://zonestamp.toolforge.org/1766131200
+Date and time according to your location: https://zonestamp.toolforge.org/1768550400
 
 ### Proposed Agenda
 * Introduction
+  * Wishing you the best for 2026!
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
+* Plans for 2026
 * Updates on Interop Report
-* Open discussion: A benchmark for Web agents
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/x8mco9jd1q-aij1)
+[Link to Meeting Notes](https://annuel.framapad.org/p/l75qoqixmk-aj1l)
