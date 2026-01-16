@@ -24,6 +24,8 @@ Date and time according to your location: https://zonestamp.toolforge.org/176855
   * General CG updates
 * Plans for 2026
 * Updates on Interop Report
+  * Identification
+  * Profiles
 
 ### Meeting Notes
 [Link to Meeting Notes](https://annuel.framapad.org/p/l75qoqixmk-aj1l)
