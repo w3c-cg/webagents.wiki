@@ -21,8 +21,9 @@ Date and time according to your location: https://zonestamp.toolforge.org/177304
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* COntinue discussion on Interop Report
+* Continue discussion on Interop Report
   * Profiles
+* AOB
 
 ### Meeting Notes
 [Link to Meeting Notes](https://annuel.framapad.org/p/umhxk2f6gu-ajh7)
