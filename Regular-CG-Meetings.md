@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Monday (Feb. 9), 09:00 CET
+## Next meeting: Monday (March 9), 09:00 CET
 
 Date and time according to your location: https://zonestamp.toolforge.org/1773043200
 
@@ -21,9 +21,9 @@ Date and time according to your location: https://zonestamp.toolforge.org/177304
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Continue discussion on Interop Report
-  * Profiles
+* Interop Report
+  * Arthur Casals: Agent-Environment Interaction
 * AOB
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/umhxk2f6gu-ajh7)
+[Link to Meeting Notes](https://annuel.framapad.org/p/lknb2eabp3-ajz1)
