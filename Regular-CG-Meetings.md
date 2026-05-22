@@ -12,7 +12,7 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Friday (March 27), 16:00 CET
+## Next meeting: Friday (May 22), 16:00 CET
 
 Date and time according to your location: https://zonestamp.toolforge.org/1774623600
 
@@ -21,9 +21,10 @@ Date and time according to your location: https://zonestamp.toolforge.org/177462
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Simple scenario presentation
-  * Please check the [description of a simple webagent scenario](https://github.com/w3c-cg/webagents/blob/illuminate-room-scenario/Meetings/RegularMeetings/hmas-scenario.md)
+* Interop report
+  * Rem Collier: Discovery Section
+  * https://github.com/w3c-cg/webagents/blob/tf-interop-discovery/TaskForces/Interoperability/Reports/report-interoperability.html
 * AOB
 
 ### Meeting Notes
-[Link to Meeting Notes](https://annuel.framapad.org/p/_EWVRtxXEMaqdwdFQpld)
+[Link to Meeting Notes](https://mensuel.framapad.org/p/bj1avfiiy9-alec)
