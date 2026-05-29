@@ -14,17 +14,16 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 
 ## Next meeting: Friday (May 22), 16:00 CET
 
-Date and time according to your location: https://zonestamp.toolforge.org/1774623600
+Date and time according to your location: https://zonestamp.toolforge.org/1780297200
 
 ### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
   * General CG updates
-* Interop report
-  * Rem Collier: Discovery Section
-  * https://github.com/w3c-cg/webagents/blob/tf-interop-discovery/TaskForces/Interoperability/Reports/report-interoperability.html
-* AOB
+* Accountability
+  * Roberto Micalizio: Accountability and Multiagent Organizations (from Concepts to Software Engineering)
+  * Andrei Ciortea and Stephen Cranefield: Towards Operationalizing Accountability for Self-Improving Multi-Agent Systems
 
 ### Meeting Notes
-[Link to Meeting Notes](https://mensuel.framapad.org/p/bj1avfiiy9-alec)
+[Link to Meeting Notes](https://mensuel.framapad.org/p/8nsvg30ysy-alj7)
