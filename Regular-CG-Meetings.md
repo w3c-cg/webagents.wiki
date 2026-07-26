@@ -12,14 +12,17 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Monday (July 17), 16:00 CEST
+## Next meeting: Monday (July 27), 09:00 CEST
 
-Date and time according to your location: https://zonestamp.toolforge.org/1784296800
+Date and time according to your location: https://zonestamp.toolforge.org/1785135600
 
 ### Proposed Agenda: Joint meeting with the W3C AI Agent Protocol CG
-* Short overview of the Interoperability Task Force
-* Updates from the AI Agent Protocol CG
+* Introduction
+  * Introduction of new participants (if any)
+  * Review minutes from the previous meeting
+  * General CG updates
+* Accountability for Self-Improving Multi-Agent Systems
 * Open discussion
 
 ### Meeting Notes
-[Link to Meeting Notes](https://semestriel.framapad.org/p/gexotuefmq-amf1)
+[Link to Meeting Notes](https://semestriel.framapad.org/p/4wzi1jf6v3-amlv)
