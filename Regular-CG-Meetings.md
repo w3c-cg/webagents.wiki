@@ -16,7 +16,7 @@ If you wish to propose content for a regular meeting (a talk, demo, discussion t
 
 Date and time according to your location: https://zonestamp.toolforge.org/1785135600
 
-### Proposed Agenda: Joint meeting with the W3C AI Agent Protocol CG
+### Proposed Agenda
 * Introduction
   * Introduction of new participants (if any)
   * Review minutes from the previous meeting
