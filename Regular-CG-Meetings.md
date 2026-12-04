@@ -12,17 +12,15 @@ The typical agenda of a regular meeting includes:
 
 If you wish to propose content for a regular meeting (a talk, demo, discussion topic, task force, etc.), you can do so by [filling out this form](https://forms.gle/nDutVGCAmpmapPLi6).
 
-## Next meeting: Monday (November 16), 09:00 CEST
+## Next meeting: Friday (December 4), 09:00 CEST
 
 Date and time according to your location: https://zonestamp.toolforge.org/1794816000
 
 ### Agenda
-* Introduction
-  * Introduction of new participants (if any)
-  * Review minutes from the previous meeting
-  * General CG updates
-* TPAC 2026 Demo and WoT PlugFest (Rem Collier)
-* Open discussion
+* Meeting Minutes: https://github.com/w3c-cg/webagents/pull/136 
+* News from the CG
+* Presentation from Paul Worrall: 
+    * Giving AI Agents identity, memory and controls to work together over the Web
 
 ### Meeting Notes
-[Link to Meeting Notes](https://semestriel.framapad.org/p/pkpc47y41d-aoov)
+[Link to Meeting Notes](https://annuel.framapad.org/p/8K1rm4Ih40fLm95dChot)
